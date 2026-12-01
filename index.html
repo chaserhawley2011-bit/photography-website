@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photography | Portfolio</title>
+<meta name="description" content="Automotive and sports photography portfolio.">
+<style>
+:root{--bg:#090909;--fg:#f5f5f5;--muted:#a5a5a5;--line:#252525;--accent:#d8d8d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,Arial,sans-serif}
+header{position:fixed;top:0;width:100%;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:22px 6%;background:rgba(9,9,9,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{font-size:14px;letter-spacing:.2em;font-weight:700;text-transform:uppercase}nav a{color:var(--fg);text-decoration:none;margin-left:26px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.hero{min-height:92vh;display:flex;align-items:end;padding:120px 6% 70px;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.05)),url('IMG_5645.webp') center 45%/cover}
+.hero-inner{max-width:900px}.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#ccc}.hero h1{font-size:clamp(48px,9vw,108px);line-height:.94;letter-spacing:-.06em;margin:18px 0 24px;text-transform:uppercase}.hero p{max-width:550px;color:#d1d1d1;font-size:16px;line-height:1.7}
+.btn{display:inline-block;margin-top:20px;padding:13px 22px;border:1px solid #eee;color:white;text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.btn:hover{background:#fff;color:#111}
+section{padding:90px 6%}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}.section-head h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.04em;margin:0;text-transform:uppercase}.section-head span{font-size:12px;color:var(--muted);letter-spacing:.12em}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.photo{position:relative;overflow:hidden;background:#171717;cursor:pointer}.photo img{width:100%;height:100%;min-height:280px;max-height:680px;object-fit:cover;display:block;transition:transform .6s}.photo:hover img{transform:scale(1.035)}.photo:nth-child(1),.photo:nth-child(4){grid-row:span 2}.photo:nth-child(1) img,.photo:nth-child(4) img{height:100%;min-height:590px}.photo-label{position:absolute;bottom:0;left:0;right:0;padding:22px;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.about{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1.4fr;gap:60px}.about h2{font-size:clamp(32px,5vw,56px);margin:0;text-transform:uppercase;letter-spacing:-.04em}.about-copy{max-width:680px;color:#ccc;line-height:1.85;font-size:16px}.about-copy p:first-child{margin-top:0}.contact{text-align:center}.contact h2{font-size:clamp(36px,6vw,68px);letter-spacing:-.05em;text-transform:uppercase;margin:0 0 18px}.contact p{color:var(--muted);line-height:1.7}.contact a{color:white}footer{padding:25px 6%;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#888;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.95);display:none;align-items:center;justify-content:center;z-index:10;padding:24px}#lightbox img{max-width:95vw;max-height:90vh;object-fit:contain}#lightbox.open{display:flex}#lightbox button{position:absolute;top:20px;right:28px;background:none;border:0;color:white;font-size:36px;cursor:pointer}
+@media(max-width:700px){header{padding:18px 5%}nav a{margin-left:12px;font-size:10px}.hero{min-height:80vh;padding:100px 5% 55px}section{padding:65px 5%}.gallery{grid-template-columns:1fr;gap:10px}.photo:nth-child(1),.photo:nth-child(4){grid-row:auto}.photo:nth-child(1) img,.photo:nth-child(4) img{min-height:350px;height:auto}.photo img{min-height:330px}.about{grid-template-columns:1fr;gap:25px}footer{padding:20px 5%;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="logo">[Your Name] / Photo</div><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero"><div class="hero-inner"><div class="eyebrow">Automotive · Sports · Moments</div><h1>Frames<br>That Move.</h1><p>Capturing the energy, detail, and emotion behind cars and sport—one frame at a time.</p><a class="btn" href="#work">Explore the gallery</a></div></div>
+<section id="work"><div class="section-head"><h2>Selected Work</h2><span>01 — 06</span></div><div class="gallery">
+<div class="photo" onclick="show(this)"><img src="IMG_4798.webp" alt="Trackside close-up of a bright pink sports shoe"><div class="photo-label">Trackside / Detail</div></div>
+<div class="photo" onclick="show(this)"><img src="IMG_3394.webp" alt="Soccer player on the field"><div class="photo-label">Sports / The Moment</div></div>
+<div class="photo" onclick="show(this)"><img src="IMG_3446.webp" alt="Soccer player near the corner flag"><div class="photo-label">Sports / On the Field</div></div>
+<div class="photo" onclick="show(this)"><img src="IMG_2193.webp" alt="Gray Lamborghini photographed head-on"><div class="photo-label">Automotive / Modern</div></div>
+<div class="photo" onclick="show(this)"><img src="IMG_3495.webp" alt="Red classic Pontiac sports car"><div class="photo-label">Automotive / Classic</div></div>
+<div class="photo" onclick="show(this)"><img src="IMG_5645.webp" alt="Blue racing car captured in motion"><div class="photo-label">Motorsport / Motion</div></div>
+</div></section>
+<section id="about" class="about"><div><div class="eyebrow">Behind the camera</div><h2>About<br>Me</h2></div><div class="about-copy">
+<p>My name is [Your Name], and I'm a 15-year-old photographer with a passion for capturing cars and sports. What started as an interest in photography has grown into something I genuinely enjoy, pushing me to develop my skills, experiment with different styles, and capture moments from unique perspectives.</p>
+<p>I specialize in automotive and sports photography, focusing on capturing the details, energy, and emotion behind every shot. Whether it's the design and character of a car or the intensity and movement of an athlete, I aim to create photos that bring the moment to life and tell a story beyond the frame.</p>
+<p>I'm constantly learning, improving, and challenging myself to become a better photographer. Every shoot is an opportunity to develop my creativity, refine my technique, and deliver photos that people can look back on and appreciate.</p>
+<p>Photography is more than just taking pictures to me; it's a way to capture moments that might otherwise pass by. I'm excited to continue growing, working with new people, and sharing my work with others.</p>
+</div></section>
+<section id="contact" class="contact"><div class="eyebrow">Let's connect</div><h2>Have a moment<br>worth capturing?</h2><p>For photography inquiries, collaborations, or just to connect.</p><a class="btn" href="mailto:your-email@example.com">Get in touch</a><p style="font-size:12px;margin-top:25px">Instagram: <a href="https://instagram.com/" target="_blank" rel="noopener">[Your Instagram]</a></p></section>
+</main><footer><span>[Your Name] Photography</span><span>Automotive & Sports</span><span>© 2026</span></footer>
+<div id="lightbox" onclick="hide()"><button aria-label="Close">&times;</button><img alt="Expanded gallery photograph"></div>
+<script>function show(el){const box=document.getElementById('lightbox');box.querySelector('img').src=el.querySelector('img').src;box.classList.add('open')}function hide(){document.getElementById('lightbox').classList.remove('open')}document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});</script>
+</body></html>
